@@ -8,6 +8,11 @@ ships with two C "drone" agents that can be loaded into a target.
 > Educational / authorized-testing tool. Only use it against processes you own or
 > are explicitly authorized to instrument.
 
+![shelly's process survey view](assets/00_view_main.svg)
+
+*The survey view: every reachable process with its namespace, capability, maps,
+and ptrace-reachability columns. Piped, the same data prints as a plain table.*
+
 ## Layout
 
 Module `codeberg.org/happyduck/shelly`, split into a thin command and focused
@@ -52,6 +57,37 @@ table when piped:
 ```sh
 ./build/shelly
 ```
+
+### A tour of the TUI
+
+Press `enter` on a process to open it in a tab — status, credentials, seccomp,
+and its memory-map regions (cycle the filter with `p`: all → writable →
+executable → rwx).
+
+![process detail tab with memory maps](assets/01_view_process.svg)
+
+Open a region's memory, then press `d` to flip between x86-64 disassembly…
+
+![region disassembly view](assets/02_view_disasm.svg)
+
+…and a raw hex dump.
+
+![region hex view](assets/03_view_hex.svg)
+
+Press `i` to inject — pick a technique (the ptrace-based ones, or the no-ptrace
+`procmem-hijack`)…
+
+![inject technique picker](assets/04_view_inject_menu.svg)
+
+…then confirm the target, technique, and argument before anything touches the
+live process.
+
+![inject confirmation screen](assets/05_view_inject_method.svg)
+
+With a resident agent loaded, press `a` for the agent console — `ping` / `peek`
+/ `call` / `list`, all run in-process.
+
+![agent console](assets/06_view_agent.svg)
 
 Subcommands:
 
