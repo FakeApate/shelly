@@ -69,7 +69,9 @@ func HexDump(addr uint64, data []byte, valid []bool, rows int) string {
 				b.WriteByte(' ') // gap between the two 8-byte halves
 			}
 		}
-		b.WriteString(" |" + ascii.String() + "|\n")
+		b.WriteString(" |")
+		b.WriteString(ascii.String())
+		b.WriteString("|\n")
 	}
 	return strings.TrimRight(b.String(), "\n")
 }

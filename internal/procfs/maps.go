@@ -178,6 +178,9 @@ func ProbeMaps(pid string) (status MapsStatus, notableRWX bool) {
 			return MapsPresent, true
 		}
 	}
+	if err := sc.Err(); err != nil {
+		return MapsUnknown, false
+	}
 	if !any {
 		return MapsNone, false
 	}

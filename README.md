@@ -5,6 +5,9 @@ to map out which processes you can reach (namespaces, capabilities, ptrace
 reachability), then injects code into a chosen target via several techniques. It
 ships with two C "drone" agents that can be loaded into a target.
 
+> Vibe coded to compare injection methods, if you need something reliable I
+> suggest checking out [PINCE](https://github.com/korcankaraokcu/PINCE).
+
 > Educational / authorized-testing tool. Only use it against processes you own or
 > are explicitly authorized to instrument.
 
