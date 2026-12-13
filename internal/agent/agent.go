@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/happyduck/shelly/internal/memview"
+	"github.com/fakeapate/shelly/internal/memview"
 )
 
 // AgentSocket is the unix-socket path a resident agent listens on in pid.

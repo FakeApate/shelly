@@ -6,7 +6,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"codeberg.org/happyduck/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/procfs"
 )
 
 func (l listModel) view(w, contentH int) string {

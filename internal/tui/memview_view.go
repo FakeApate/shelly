@@ -6,7 +6,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"codeberg.org/happyduck/shelly/internal/memview"
+	"github.com/fakeapate/shelly/internal/memview"
 )
 
 func (d detailModel) memViewBody(w, contentH int) string {

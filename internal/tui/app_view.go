@@ -8,7 +8,7 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/agent"
 )
 
 func (m model) View() tea.View {

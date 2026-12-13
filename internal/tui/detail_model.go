@@ -7,8 +7,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
-	"codeberg.org/happyduck/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/procfs"
 )
 
 // permFilter restricts the maps table to regions matching certain permissions.

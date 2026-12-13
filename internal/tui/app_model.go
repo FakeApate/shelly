@@ -6,7 +6,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"codeberg.org/happyduck/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/procfs"
 )
 
 // openDetailMsg asks the root model to open (or focus) a detail tab.

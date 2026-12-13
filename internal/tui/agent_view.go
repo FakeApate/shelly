@@ -6,7 +6,7 @@ import (
 
 	"charm.land/lipgloss/v2"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/agent"
 )
 
 func (d detailModel) consoleBody(w, contentH int) string {

@@ -13,7 +13,7 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"codeberg.org/happyduck/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/procfs"
 )
 
 // technique is one selectable injection method. run executes against the target;

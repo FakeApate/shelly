@@ -1,4 +1,4 @@
-module codeberg.org/happyduck/shelly
+module github.com/fakeapate/shelly
 
 go 1.26.3
 

@@ -18,7 +18,7 @@ and ptrace-reachability columns. Piped, the same data prints as a plain table.*
 
 ## Layout
 
-Module `codeberg.org/happyduck/shelly`, split into a thin command and focused
+Module `github.com/fakeapate/shelly`, split into a thin command and focused
 internal packages:
 
 ```

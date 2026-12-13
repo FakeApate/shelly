@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"codeberg.org/happyduck/shelly/internal/inject"
+	"github.com/fakeapate/shelly/internal/inject"
 )
 
 // matchesDisplay renders completion candidates as basenames wrapped to width.

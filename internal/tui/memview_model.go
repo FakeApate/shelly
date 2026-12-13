@@ -5,7 +5,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"codeberg.org/happyduck/shelly/internal/memview"
+	"github.com/fakeapate/shelly/internal/memview"
 )
 
 func (d detailModel) memRows(contentH int) int { return max(contentH-3, 3) } // border + header

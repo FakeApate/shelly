@@ -6,7 +6,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/agent"
 )
 
 // agentReplyMsg carries a resident agent's (formatted) response back to the

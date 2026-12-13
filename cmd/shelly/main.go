@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"text/tabwriter"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
-	"codeberg.org/happyduck/shelly/internal/inject"
-	"codeberg.org/happyduck/shelly/internal/procfs"
-	"codeberg.org/happyduck/shelly/internal/tui"
+	"github.com/fakeapate/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/inject"
+	"github.com/fakeapate/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/tui"
 )
 
 func main() {

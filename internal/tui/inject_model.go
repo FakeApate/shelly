@@ -10,9 +10,9 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"codeberg.org/happyduck/shelly/internal/agent"
-	"codeberg.org/happyduck/shelly/internal/inject"
-	"codeberg.org/happyduck/shelly/internal/procfs"
+	"github.com/fakeapate/shelly/internal/agent"
+	"github.com/fakeapate/shelly/internal/inject"
+	"github.com/fakeapate/shelly/internal/procfs"
 )
 
 // injectState drives the modal injection flow: pick a technique, enter its
